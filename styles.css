@@ -58,7 +58,7 @@ body {
   color: #ffffff;
   max-width: 520px;
   display: grid;
-  gap: 0.75rem;
+  gap: 1rem;
 }
 
 .hero__eyebrow {
@@ -75,10 +75,53 @@ body {
   font-weight: 700;
 }
 
+.hero__badge-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.2rem 0 0.4rem;
+}
+
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  backdrop-filter: blur(6px);
+}
+
 .hero__subtitle {
   font-size: 1.05rem;
   line-height: 1.7;
   opacity: 0.9;
+}
+
+.hero__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.6rem;
+  margin-top: 0.6rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(253, 212, 70, 0.92), rgba(68, 119, 255, 0.92));
+  color: #0f1d3d;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  box-shadow: 0 18px 40px -22px rgba(17, 33, 70, 0.75);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.hero__cta:hover,
+.hero__cta:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 48px -18px rgba(17, 33, 70, 0.85);
 }
 
 .info {
@@ -117,6 +160,15 @@ body {
 
 .summary {
   margin-top: clamp(1.75rem, 3vw, 2.5rem);
+}
+
+.summary__heading {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+  margin-bottom: 0.85rem;
+  text-transform: uppercase;
 }
 
 .summary__card {
